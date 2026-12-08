@@ -1,0 +1,14 @@
+{
+  "name": "ai-group-mystery",
+  "version": "0.1.0",
+  "description": "真人玩家 + 多个 AI 角色混居的群聊式剧本杀原型（多人 AI 群聊 / 剧情状态机）",
+  "type": "module",
+  "scripts": {
+    "demo": "node src/demo.mjs",
+    "web": "node src/server.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}
